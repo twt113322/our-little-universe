@@ -1,0 +1,16 @@
+{
+  "name": "我们的小星球",
+  "short_name": "小星球",
+  "description": "把每一段回忆，放进属于我们的宇宙。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050407",
+  "theme_color": "#070609",
+  "icons": [
+    {"src":"./assets/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"./assets/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

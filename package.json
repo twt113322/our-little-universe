@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"dev":"node server.mjs","check":"node --check app.js && node --check db.js && node --check server.mjs"},"private":true}

@@ -29,3 +29,9 @@ PWA 安装与离线缓存要求 HTTPS；`localhost` 仅用于电脑测试。手�
 ## 数据说明
 
 照片存储在当前浏览器中。清除网站数据、使用隐私浏览模式或更换设备都可能导致照片不可用，请定期在设置中导出 ZIP 备份。
+
+## 正式网址
+
+https://twt113322.github.io/our-little-universe/
+
+手机也可以扫描 `assets/phone-qr.png` 中的二维码打开。
